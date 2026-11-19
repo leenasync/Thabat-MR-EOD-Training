@@ -77,3 +77,4 @@ crashlytics-build.properties
 # Local-only files
 *_BurstDebugInformation_DoNotShip/
 .vscode/
+__pycache__/
